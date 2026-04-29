@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | MediCare</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <nav id="navbar">
+        <a href="index.html" class="logo">
+            <i data-lucide="activity"></i>
+            Medi<span>Care</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Book Appointment</a>
+        <div class="hamburger">
+            <i data-lucide="menu"></i>
+        </div>
+    </nav>
+
+    <main>
+        <section class="container" style="padding-top: 160px;">
+            <div class="section-title">
+                <h2>About <span>MediCare</span></h2>
+                <p>Leading the way in medical excellence for over 20 years.</p>
+            </div>
+            
+            <div style="display: flex; gap: 60px; align-items: center; margin-bottom: 100px;">
+                <div style="flex: 1;">
+                    <img src="assets/hero.png" alt="Our Facility" style="width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-soft);">
+                </div>
+                <div style="flex: 1;">
+                    <h3 style="font-size: 2rem; margin-bottom: 24px;">Our Mission & Vision</h3>
+                    <p style="color: var(--text-light); margin-bottom: 24px;">At MediCare, we believe that healthcare should be accessible, personalized, and high-quality. Our mission is to provide world-class medical services using the latest technologies while maintaining a human touch.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                        <div class="glass-card">
+                            <h4 style="color: var(--primary); margin-bottom: 8px;">20+</h4>
+                            <p style="font-size: 0.9rem;">Years of Experience</p>
+                        </div>
+                        <div class="glass-card">
+                            <h4 style="color: var(--primary); margin-bottom: 8px;">500+</h4>
+                            <p style="font-size: 0.9rem;">Expert Doctors</p>
+                        </div>
+                        <div class="glass-card">
+                            <h4 style="color: var(--primary); margin-bottom: 8px;">1M+</h4>
+                            <p style="font-size: 0.9rem;">Happy Patients</p>
+                        </div>
+                        <div class="glass-card">
+                            <h4 style="color: var(--primary); margin-bottom: 8px;">50+</h4>
+                            <p style="font-size: 0.9rem;">Awards Won</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: #1e293b; color: white; padding: 80px 0 40px;">
+        <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+            <div>
+                <a href="#" class="logo" style="color: white; margin-bottom: 24px;">
+                    <i data-lucide="activity"></i>
+                    Medi<span style="color: var(--primary-light);">Care</span>
+                </a>
+                <p style="opacity: 0.7; font-size: 0.9rem;">Providing premium healthcare services with a focus on modern medical excellence and compassionate patient care.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 24px;">Quick Links</h4>
+                <ul style="list-style: none;">
+                    <li style="margin-bottom: 12px;"><a href="about.html" style="color: white; opacity: 0.7; text-decoration: none;">About Us</a></li>
+                    <li style="margin-bottom: 12px;"><a href="services.html" style="color: white; opacity: 0.7; text-decoration: none;">Services</a></li>
+                    <li style="margin-bottom: 12px;"><a href="doctors.html" style="color: white; opacity: 0.7; text-decoration: none;">Doctors</a></li>
+                    <li style="margin-bottom: 12px;"><a href="contact.html" style="color: white; opacity: 0.7; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 24px;">Contact Info</h4>
+                <p style="opacity: 0.7; font-size: 0.9rem; margin-bottom: 12px;">123 Health Ave, Medical City</p>
+                <p style="opacity: 0.7; font-size: 0.9rem; margin-bottom: 12px;">contact@medicare.com</p>
+                <p style="opacity: 0.7; font-size: 0.9rem;">+1 (555) 000-1234</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
